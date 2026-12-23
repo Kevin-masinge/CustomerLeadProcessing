@@ -1,0 +1,20 @@
+CUSTOMER LEAD PROCESSING SUMMARY
+================================
+Run date: 2026-12-22 20:39:05.374076
+
+Total records: 6
+Processed leads: 3
+Previously processed: 1
+Rejected leads: 2
+
+PROCESSED LEAD IDS
+1043671
+1043672
+1043673
+
+SKIPPED LEAD IDS
+1043676
+
+REJECTED LEAD IDS
+1043678: Missing first name
+1043671: Duplicate Lead ID
